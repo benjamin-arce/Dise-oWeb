@@ -1,0 +1,278 @@
+* { /*reset basico para todos los elementos de la pagina*/
+    margin: 0; /*elimina los margenes por defecto*/
+    padding: 0; /*elimina el padding por defecto*/
+    box-sizing: border-box; /*ancho y alto*/
+}  
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background-color: whitesmoke; 
+    color: #222; 
+    line-height: 1.6; 
+    font-weight: 400; 
+}
+
+
+
+header {
+    display: flex;
+    flex-direction: column; /*pone el contenido el columnas*/
+}
+
+.header-1 {
+    display: flex; 
+    justify-content: space-between;
+    align-items: center; /*alinea verticalmente en el centro*/
+    padding: 1rem 2rem; /*espacio interno*/
+    background-color: #222;
+}
+
+.logo img {
+    background-color: white;
+    max-width: 100%; /*evita que la imagen se salga del contenedor*/
+    height: auto; /*mantiene la proporcion original de la imagen*/
+}
+
+.slogan {
+    flex: 1;
+    text-align: center;
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3); 
+}
+
+.slogan p {
+    font-family: Georgia, 'Times New Roman', serif; 
+    color: #c49b66; 
+    font-size: 2.2rem;
+    font-weight: bold;
+    margin: 0;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4); 
+}
+
+.messi img {
+    width: 60%; 
+    height: auto; 
+    max-width: 600%; 
+    display: block; /* elimina espacio debajo de la imagen */
+    margin: 2rem auto; 
+}
+
+.messi-foto {
+    font-style: italic; 
+    font-size: small;
+    text-align: center;
+    font-weight: bold;
+    margin: auto;
+    text-transform: uppercase;
+}
+
+
+
+
+
+nav ul {
+    list-style: none;   /* saca los puntitos de las listas */
+    display: flex;      /* muestra los <li> en fila horizontal */
+    gap: 2rem;         /* espacio entre cada item */
+}
+
+nav a {
+    text-decoration: none;         /* saca el subrayado de los links */
+    color: #555;                
+    font-weight: bold;             
+    text-transform: uppercase;     /* convierte texto a MAYÚSCULAS */
+    transition: color 0.3s ease;   /* transición suave al cambiar color (hover) */
+}
+
+nav a:hover {
+    color: #c49b66; /* cambia el color del texto */
+}
+
+
+
+
+
+main {
+    padding: 2rem; 
+}
+
+section {
+    margin-bottom: 3rem; 
+}
+
+h2 {
+    font-family: Georgia, 'Times New Roman', serif; 
+    color: white;
+    background-color: #222; 
+    margin-bottom: 3rem;          /* espacio debajo del título */
+    margin-left: 1rem;            /* separación del borde izquierdo */
+    margin-right: 1rem;          /* separación del borde derecho */
+    font-size: 2rem;             
+    font-weight: bold;                       
+    padding: 1rem;                
+    border-radius: 15px 15px;  
+    position: sticky;             /* se pega mientras haces scroll */
+    top: 15px;                    /* distancia desde arriba cuando se pega */
+    z-index: 5;                  /* aparece por encima de otros elementos */
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3); 
+}
+
+
+h3 {
+    font-family: Georgia, 'Times New Roman', serif; 
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #222;
+    margin: 0.5rem 0;
+}
+
+.productos {
+    display: grid;    
+    grid-template-columns: auto;
+    gap: 2rem;              
+    justify-items: center; 
+}
+
+.producto {
+    flex: 1;                
+    max-width: 500px;       
+    text-align: center;    
+    padding: 1rem;          
+    border: 1px solid #ddd; 
+    border-radius: 8px;     
+    transition: transform 0.3s ease; 
+    
+}
+
+.producto:hover {
+    transform: scale(1.05); /* agranda el producto al pasar el mouse */
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1); 
+}
+
+.producto img {
+    width: 100%;           
+    height: 650px;        
+    border-radius: 5px;   
+    border: 1px solid #ccc; 
+}
+
+.boton {
+    width: 50%;
+    height: auto;
+    margin: auto;
+    text-align: center;     
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3); 
+    font-weight: bold;
+    color: black; 
+    background-color: #c49b66;
+    padding: 1rem;
+    border: 1px solid black;
+    border-radius: 5px;
+    transition: 2px 2px 8px rgba(0,0,0,0.3);
+    cursor: pointer;
+}
+
+.boton:hover {
+    transform: scale(1.05);
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+
+.locales {
+    text-align: center;
+    display: grid;
+    grid-template-columns: auto;
+    justify-items: center;    
+    gap: 5rem;
+}
+
+
+.local {
+    flex: 1;                
+    max-width: 500px;       
+    text-align: center;     
+    padding: 1rem;         
+    border: 1px solid #ddd; 
+    border-radius: 8px; 
+}
+
+.local img {
+    width: 100%;           
+    height: 300px;         
+    border-radius: 5px;    
+    border: 1px solid #ccc; 
+}
+
+.local-titulo {
+    font-family: Georgia, 'Times New Roman', serif; 
+    font-size: 1.4rem;
+    padding: 1rem;
+    font-weight: bold; 
+    text-transform: uppercase;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+.redes {
+    text-align: center;
+    margin: 2rem auto;    
+    padding: 2rem;        
+}
+
+
+.redes nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;            
+    list-style: none;     
+    margin: auto;    
+}
+
+
+.redes nav ul li img {
+    width: 50px;      
+    height: 50px;        
+    border-radius: 8px;  
+    border: 2px solid #ddd;
+    transition: 1px 1px 8px rgba(0,0,0,0.3);
+    object-fit: contain;
+}
+
+.redes nav ul li img:hover {
+    transform: scale(1.1);
+    box-shadow: 1px 1px 8px rgba(0,0,0,0.3);
+}
+
+
+
+footer {
+    text-align: center;   
+    padding: 1rem;       
+    background: #222;     
+    color: white;        
+    font-size: 1rem;    
+}
+
+
+
+/*movil*/
+@media (max-width: 768px) { /* hasta 768px de ancho */
+    .productos { grid-template-columns: 1fr; } /* 1 columna */
+    .locales { grid-template-columns: 1fr; } 
+    .header-1 { flex-direction: column; } 
+}
+
+/* tablet */
+@media (min-width: 769px) and (max-width: 1024px) { /* entre 769px y 1024px de ancho */
+    .productos { grid-template-columns: repeat(2, 1fr); } /* 2 columnas */
+    .locales { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* escritorio */
+@media (min-width: 1025px) { /* desde 1025px en adelante */
+    .productos { grid-template-columns: repeat(4, 1fr); } /* 4 columnas */
+    .locales { grid-template-columns: repeat(3, 1fr); }
+}
